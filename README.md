@@ -34,3 +34,6 @@ Data augmentation for NLP model training.
 Personalized learning tools that generate study material.
 Entertainment bots that generate jokes, stories, or poetry.
 Fake news or spam detection (as a test case for AI ethics).
+
+*OUTPUT*:
+![Image](https://github.com/user-attachments/assets/af4914e4-f6c7-4a92-8396-aa9f4c5ba900)
