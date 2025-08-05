@@ -12,7 +12,7 @@
 
 *MENTOR*: NEELA SANTHOSH
 
-DESCRIPTION OF THE PROECT:
+DESCRIPTION OF THE PROJECT:
 In this project, I built a simple yet powerful text generation model using GPT-2, which is a pre-trained transformer-based model developed by OpenAI. We used tools like the Transformers library by Hugging Face, PyTorch, and Google Colab to run the code. These tools work together to make the complex task of natural language generation easier and accessible even to beginners like students and hobbyists. Below is a breakdown of each tool and its real-world significance.
 One of the core libraries used in this project is the transformers library, developed by Hugging Face. It provides thousands of pre-trained models in 100+ languages and is used for tasks like text classification, question answering, translation, summarization, and of course, text generation.
 
